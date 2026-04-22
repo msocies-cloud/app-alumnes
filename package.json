@@ -1,0 +1,11 @@
+{
+  "name": "firo-soller-aula-acollida",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App estàtica de vocabulari del Firó de Sóller per a l'aula d'acollida lingüística.",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod"
+  }
+}

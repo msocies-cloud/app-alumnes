@@ -1,0 +1,426 @@
+:root {
+  --bg: #f8f3e8;
+  --paper: #fffaf0;
+  --ink: #1e2a26;
+  --muted: #566460;
+  --accent: #c5422f;
+  --accent-dark: #8c2d20;
+  --olive: #6e7d34;
+  --sea: #1f5f78;
+  --gold: #d5a73b;
+  --card: rgba(255, 250, 240, 0.82);
+  --line: rgba(30, 42, 38, 0.12);
+  --shadow: 0 18px 40px rgba(70, 51, 20, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(213, 167, 59, 0.22), transparent 28%),
+    radial-gradient(circle at top right, rgba(31, 95, 120, 0.22), transparent 24%),
+    linear-gradient(180deg, #f6e9c8 0%, var(--bg) 32%, #efe7d8 100%);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 56px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 28px;
+}
+
+.hero-copy,
+.hero-panel,
+.intro-strip article,
+.flag-card,
+.dictionary-section,
+.activity-card,
+.teacher-section {
+  backdrop-filter: blur(6px);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.hero-copy {
+  padding: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-family: "Fraunces", serif;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  margin-bottom: 18px;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.hero-text,
+.section-heading p,
+.flag-card p,
+.term-card p,
+.activity-card p,
+.teacher-list p,
+.intro-strip p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.button,
+.speak-button,
+.icon-button {
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.button:hover,
+.speak-button:hover,
+.icon-button:hover,
+.option-button:hover,
+.filter-button:hover {
+  transform: translateY(-1px);
+}
+
+.primary {
+  background: var(--accent);
+  color: #fffaf4;
+  box-shadow: 0 12px 24px rgba(197, 66, 47, 0.22);
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.small {
+  padding: 10px 16px;
+}
+
+.hero-panel {
+  padding: 24px;
+  display: flex;
+}
+
+.hero-card {
+  width: 100%;
+  border-radius: 24px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 243, 221, 0.85)),
+    linear-gradient(180deg, rgba(213, 167, 59, 0.18), transparent);
+  padding: 28px;
+  border: 1px solid rgba(213, 167, 59, 0.28);
+}
+
+.hero-card-label {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(30, 42, 38, 0.08);
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.speak-button,
+.icon-button,
+.option-button,
+.filter-button {
+  background: rgba(30, 42, 38, 0.08);
+  color: var(--ink);
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.intro-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.intro-strip article {
+  padding: 24px;
+}
+
+.flags-section,
+.practice-section {
+  margin-bottom: 28px;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+}
+
+.flag-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.flag-card {
+  padding: 20px;
+}
+
+.flag-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(30, 42, 38, 0.08);
+}
+
+.source-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.source-note a {
+  color: var(--sea);
+}
+
+.dictionary-section,
+.teacher-section {
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: end;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+  min-width: min(100%, 300px);
+}
+
+.search-box input {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-button.active,
+.option-button.correct {
+  background: var(--olive);
+  color: #fffef8;
+}
+
+.option-button.wrong {
+  background: var(--accent);
+  color: #fffef8;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.term-card {
+  border-radius: 24px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid var(--line);
+}
+
+.term-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 7px 12px;
+  background: rgba(31, 95, 120, 0.1);
+  color: var(--sea);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.term-title {
+  font-size: 1.3rem;
+}
+
+.term-example {
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: rgba(213, 167, 59, 0.12);
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.activity-card {
+  padding: 24px;
+}
+
+.category-options,
+.quiz-options {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 12px;
+}
+
+.feedback {
+  min-height: 28px;
+  font-weight: 700;
+}
+
+.feedback.ok {
+  color: var(--olive);
+}
+
+.feedback.error {
+  color: var(--accent-dark);
+}
+
+.teacher-list {
+  display: grid;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .practice-grid,
+  .flag-grid,
+  .cards-grid,
+  .intro-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .page-shell {
+    width: min(100% - 20px, 1120px);
+    padding-top: 18px;
+  }
+
+  .hero-copy,
+  .dictionary-section,
+  .teacher-section,
+  .activity-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 620px) {
+  h1 {
+    font-size: 2.35rem;
+  }
+
+  .toolbar {
+    align-items: stretch;
+  }
+
+  .search-box {
+    min-width: 100%;
+  }
+
+  .button,
+  .speak-button,
+  .icon-button,
+  .option-button,
+  .filter-button {
+    width: 100%;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+}

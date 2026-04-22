@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firó de Sóller | Vocabulari per a l'aula d'acollida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Aula d'acollida lingüística · Català</p>
+          <h1>Aprenem el vocabulari del Firó de Sóller</h1>
+          <p class="hero-text">
+            Una app curta, visual i interactiva per treballar paraules del Firó
+            amb suport de definicions senzilles, exemples i activitats de classe.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#diccionari">Començar</a>
+            <a class="button secondary" href="#activitats">Fer activitats</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-card">
+            <span class="hero-card-label">Paraula del dia</span>
+            <h2 id="featured-term">Capità Angelats</h2>
+            <p id="featured-definition">
+              Cap dels defensors sollerics durant el simulacre del Firó.
+            </p>
+            <button class="speak-button" id="speak-featured" type="button">
+              Escolta la paraula
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro-strip" aria-label="Objectius d'aprenentatge">
+          <article>
+            <h2>Què podem fer?</h2>
+            <p>Aprendre paraules noves, escoltar-les, classificar-les i jugar.</p>
+          </article>
+          <article>
+            <h2>Per a qui és?</h2>
+            <p>Per a alumnat que comença a entendre i parlar català.</p>
+          </article>
+          <article>
+            <h2>Com ho treballam?</h2>
+            <p>Amb vocabulari clar, exemples senzills i suport visual.</p>
+          </article>
+        </section>
+
+        <section class="flags-section" id="banderes">
+          <div class="section-heading">
+            <p class="eyebrow">Referències culturals</p>
+            <h2>Banderes tradicionals del Firó</h2>
+            <p>
+              Aquestes imatges són recreacions didàctiques per a classe basades
+              en la simbologia pública més citada del Firó: la creu de sant Jordi
+              pels pagesos o cristians i la mitja lluna pels moros.
+            </p>
+          </div>
+          <div class="flag-grid">
+            <article class="flag-card">
+              <img
+                src="assets/bandera-pagesos.svg"
+                alt="Recreació didàctica de la bandera dels pagesos, blanca amb creu vermella de sant Jordi"
+              />
+              <h3>Pagesos / Cristians</h3>
+              <p>
+                Bandera blanca amb creu vermella, molt semblant a la de sant
+                Jordi d'Anglaterra, símbol dels defensors sollerics.
+              </p>
+            </article>
+            <article class="flag-card">
+              <img
+                src="assets/bandera-moros.svg"
+                alt="Recreació didàctica de la bandera turca, vermella amb mitja lluna i estrella blanques"
+              />
+              <h3>Moros / Pirates</h3>
+              <p>
+                Referència turca en vermell i blanc, amb la mitja lluna i
+                l'estrella que identifiquen el bàndol invasor a la representació.
+              </p>
+            </article>
+          </div>
+          <div class="source-note">
+            <strong>Fonts de context:</strong>
+            <a
+              href="https://ajsoller.net/sites/cilma_soller/files/2024-04/El%20Firo%20de%20S%C3%B3ller%20-%20English.pdf"
+              target="_blank"
+              rel="noreferrer"
+              >Ajuntament de Sóller</a
+            >
+            <span>·</span>
+            <a
+              href="https://www.facebook.com/pagesosfiro/photos/sha-acabat-baixada-de-bandera-ja-queda-menys-pel-millor-fir%C3%B3-el-de-2019/1654602271255852/?locale=pt_BR"
+              target="_blank"
+              rel="noreferrer"
+              >Facebook de Pagesos</a
+            >
+            <span>·</span>
+            <a
+              href="https://es.wikipedia.org/wiki/Fir%C3%B3_de_S%C3%B3ller"
+              target="_blank"
+              rel="noreferrer"
+              >Wikipedia, resum del Firó</a
+            >
+            <span>·</span>
+            <a
+              href="https://ajsoller.net/sites/cilma_soller/files/2020-03/Preg%C3%B3%20Fires%20i%20Festes%202011.pdf"
+              target="_blank"
+              rel="noreferrer"
+              >Pregó de la Fira 2011</a
+            >
+          </div>
+        </section>
+
+        <section class="dictionary-section" id="diccionari">
+          <div class="section-heading">
+            <p class="eyebrow">Diccionari visual</p>
+            <h2>Vocabulari del Firó</h2>
+            <p>
+              Cerca una paraula o filtra per categoria. Cada targeta inclou una
+              definició fàcil i una frase model.
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <label class="search-box" for="search">
+              <span>Cerca</span>
+              <input
+                id="search"
+                type="search"
+                placeholder="Exemple: foc, pageses, espardenyes..."
+                autocomplete="off"
+              />
+            </label>
+            <div class="filter-group" id="filters" aria-label="Filtres de categoria"></div>
+          </div>
+
+          <div class="cards-grid" id="term-cards" aria-live="polite"></div>
+        </section>
+
+        <section class="practice-section" id="activitats">
+          <div class="section-heading">
+            <p class="eyebrow">Activitats</p>
+            <h2>Practiquem junts</h2>
+            <p>Fes una classificació ràpida i després prova un qüestionari curt.</p>
+          </div>
+
+          <div class="practice-grid">
+            <article class="activity-card">
+              <h3>1. A quina categoria va?</h3>
+              <p id="category-question"></p>
+              <div class="category-options" id="category-options"></div>
+              <p class="feedback" id="category-feedback" aria-live="polite"></p>
+              <button class="button secondary small" id="next-category" type="button">
+                Nova paraula
+              </button>
+            </article>
+
+            <article class="activity-card">
+              <h3>2. Tria la definició correcta</h3>
+              <p id="quiz-question"></p>
+              <div class="quiz-options" id="quiz-options"></div>
+              <p class="feedback" id="quiz-feedback" aria-live="polite"></p>
+              <button class="button secondary small" id="next-quiz" type="button">
+                Següent pregunta
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <section class="teacher-section">
+          <div class="section-heading">
+            <p class="eyebrow">Idea per a classe</p>
+            <h2>Com es pot usar a l'aula?</h2>
+          </div>
+          <div class="teacher-list">
+            <p>1. Miram les banderes i explicam qui és cada bàndol.</p>
+            <p>2. Llegim el vocabulari en veu alta i escoltam les paraules.</p>
+            <p>3. Feim les activitats en parelles o en gran grup.</p>
+            <p>4. Acabam amb frases pròpies: “Jo veig...”, “Això és...”, “Serveix per...”</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="term-card-template">
+      <article class="term-card">
+        <div class="term-header">
+          <span class="tag"></span>
+          <button class="icon-button" type="button">Escolta</button>
+        </div>
+        <h3 class="term-title"></h3>
+        <p class="term-definition"></p>
+        <p class="term-example"></p>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
